@@ -1,7 +1,8 @@
 # PostgreSQL with the settings the packaged application expects
 services:
   postgres:
-    image: postgres:16
+    # "bookworm" still knows legacy time zone names such as Asia/Calcutta, sent by Java on Windows
+    image: postgres:16-bookworm
     environment:
       POSTGRES_USER: quarkus_test
       POSTGRES_PASSWORD: quarkus_test
