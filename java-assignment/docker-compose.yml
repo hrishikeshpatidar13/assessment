@@ -1,0 +1,10 @@
+# PostgreSQL with the settings the packaged application expects
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: quarkus_test
+      POSTGRES_PASSWORD: quarkus_test
+      POSTGRES_DB: quarkus_test
+    ports:
+      - "15432:5432"

@@ -4,7 +4,10 @@ import java.time.LocalDateTime;
 
 public class Warehouse {
 
-  // unique identifier
+  // technical identifier, assigned when the warehouse is stored
+  public Long id;
+
+  // unique among active warehouses; a replacement reuses the code of the warehouse it replaces
   public String businessUnitCode;
 
   public String location;
