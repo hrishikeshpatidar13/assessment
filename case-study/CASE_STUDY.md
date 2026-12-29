@@ -20,7 +20,10 @@
 
 **Example:** a warehouse costs €30,000 a month to rent and serves two stores. Split equally, each pays €15,000. Split by space used (70% and 30%), they pay €21,000 and €9,000. The total is the same, but the stores' results look very different, so finance and operations must agree on the rule before anything is built.
 
-**Related experience:** I have worked on a GST project, on CART, a credit appraisal rating tool, and on healthcare projects. The common lesson I would bring is traceability: a tax amount, a credit rating or a patient record is only useful if you can show where it came from and which rules applied. I would hold allocated costs to the same standard.
+**Related experience**
+- **GST invoicing system:** I designed and developed validation and database logic for invoices carrying supplier and recipient details, accounting codes and tax amounts. A cost record needs the same discipline: check the required fields and codes when the data enters, because a wrong code is much harder to find in a report later.
+- **Payroll management system:** I wrote data access and service classes, and worked on data extraction and loading. The system covered salary structures, shifts, claims and advances. It shows why labour is hard to allocate: the cost of one employee has several parts, and only some of them relate directly to hours worked.
+- **CART, a credit appraisal and rating tool:** I developed validation logic and data export. A rating combines several dimensions, so users need to see what is behind the result. The same is true for an allocated cost.
 
 **Questions I would ask**
 1. Which decisions will these figures support: pricing, store profitability or closing a warehouse?
@@ -55,6 +58,8 @@
 
 **Link to this system:** the limits on warehouses per store and products per warehouse already restrict the options. It is worth asking what each limit costs, because relaxing one may save more than optimising within it.
 
+**Related experience:** I led delivery of an interactive machine-scheduling application, and contributed to the requirements, database schema and data-flow diagrams of a supply chain platform. Scheduling is a similar problem to warehouse use: capacity is limited, and filling every slot leaves no room for urgent work. That is why I would agree on a target range for warehouse use rather than aim for 100%.
+
 **Questions I would ask**
 1. What is the largest cost category, and is it growing faster than volume?
 2. Which service levels are promised in contracts, and which are only targets?
@@ -83,7 +88,7 @@
 
 **Is real time needed?** Not everywhere. Cost alerts benefit from data that is minutes old. Closed accounting periods need to be complete and correct, so a daily batch may suit them better and cost less.
 
-**Related experience:** tax, credit and healthcare systems all depend on data from other systems, and incorrect data there has real consequences. That is why I would put validation, reconciliation and access control in the first version rather than adding them later.
+**Related experience:** I have worked on a clinical trial platform, where I built Spring Boot microservices and integrated third-party tools for video calls, call recording and data tokenization. I also designed a proof of concept that processes invoices with four cooperating AI agents: classifier, billing, purchase and payment. External services can be slow, unavailable or send unexpected data, so I would plan for failures and validation from the first version. If invoice classification were automated here, I would keep a person approving uncertain or high-value cases.
 
 **Questions I would ask**
 1. Which financial systems are involved, and do they offer APIs, events or only file exports?
