@@ -27,7 +27,7 @@ docker compose up -d
 java -jar target/quarkus-app/quarkus-run.jar
 ```
 
-The application listens on <http://localhost:8080> and shows a small UI at <http://localhost:8080/index.html>. It recreates its tables and sample data at every start, as in the original code base.
+The application listens on <http://localhost:8080> and the supplied product page is at <http://localhost:8080/index.html>. Everything else is available through the API below. It recreates its tables and sample data at every start, as in the original code base.
 
 ## Test it
 
